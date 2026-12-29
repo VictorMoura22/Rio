@@ -236,7 +236,9 @@
    "horario": "Qui–ter 8h–17h; qua 11h–17h; Museu grátis, fechado às quartas",
    "como_chegar": "A pé, ~700 m",
    "nota": "Associação AAJB permite entrar 6h–18h (preço não confirmado)",
-   "fonte": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos"
+   "fonte": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos",
+   "lat": -22.9706778,
+   "lon": -43.2234752
   },
   {
    "id": "parque-lage",
@@ -246,7 +248,9 @@
    "horario": "8h–18h; trilha do Corcovado até 15h",
    "como_chegar": "A pé pela R. Jardim Botânico, ~1,5 km",
    "nota": "",
-   "fonte": "https://parquenacionaldatijuca.rio/"
+   "fonte": "https://parquenacionaldatijuca.rio/",
+   "lat": -22.961123,
+   "lon": -43.2127151
   },
   {
    "id": "lagoa",
@@ -256,7 +260,9 @@
    "horario": "livre; evitar à noite",
    "como_chegar": "A pé, ~1,5 km até a ciclovia",
    "nota": "Ciclovia de 7,5 km",
-   "fonte": ""
+   "fonte": "",
+   "lat": -22.9722713,
+   "lon": -43.216449
   },
   {
    "id": "ipanema-arpoador",
@@ -266,7 +272,9 @@
    "horario": "praia antes das 10h ou após 16h",
    "como_chegar": "Ônibus (R$ 5) ou bicicleta pela Lagoa",
    "nota": "Chegar 40 min antes do pôr do sol na Pedra do Arpoador",
-   "fonte": ""
+   "fonte": "",
+   "lat": -22.9903829,
+   "lon": -43.1909875
   },
   {
    "id": "centro-livrarias",
@@ -276,7 +284,9 @@
    "horario": "Real Gabinete seg–sex 10h–17h; CCBB fecha às terças; Leonardo da Vinci sáb só até 13h30",
    "como_chegar": "Ônibus 105 ou 309 até o Centro",
    "nota": "Folha Seca: R. do Ouvidor, 37",
-   "fonte": "https://www.tupi.fm/?p=2013218"
+   "fonte": "https://www.tupi.fm/?p=2013218",
+   "lat": -22.9053207,
+   "lon": -43.1822403
   },
   {
    "id": "mar",
@@ -286,7 +296,9 @@
    "horario": "MAR 11h–18h, fecha às quartas, só cartão; Museu do Amanhã 10h–18h (dia de fechamento divergente)",
    "como_chegar": "Ônibus ao Centro + VLT até Praça Mauá",
    "nota": "",
-   "fonte": "https://museudoamanha.org.br/en/welcome"
+   "fonte": "https://museudoamanha.org.br/en/welcome",
+   "lat": -22.8966566,
+   "lon": -43.1819719
   },
   {
    "id": "mac-niteroi",
@@ -296,7 +308,9 @@
    "horario": "Ter–dom 10h–18h",
    "como_chegar": "Ônibus ao Centro, barca Praça XV–Araribóia",
    "nota": "Pôr do sol com vista do Rio",
-   "fonte": "https://folhadoleste.com.br/mac-niteroi-30-anos-exposicoes/"
+   "fonte": "https://folhadoleste.com.br/mac-niteroi-30-anos-exposicoes/",
+   "lat": -22.9078065,
+   "lon": -43.1257273
   },
   {
    "id": "urca",
@@ -306,7 +320,9 @@
    "horario": "Pista ~6h–18h; bondinho 8h–21h",
    "como_chegar": "548 até metrô Botafogo + 513 até a Urca",
    "nota": "Fechar na Praia Vermelha e no Bar Urca",
-   "fonte": "https://bondinho.com.br/ingresso-bondinho"
+   "fonte": "https://bondinho.com.br/ingresso-bondinho",
+   "lat": -22.9539236,
+   "lon": -43.1644622
   },
   {
    "id": "cristo-trilha",
@@ -316,7 +332,9 @@
    "horario": "Trilha do Parque Lage até 15h; trem 8h–19h",
    "como_chegar": "A pé até o Parque Lage",
    "nota": "Não subir sozinho (há roubos); ir cedo",
-   "fonte": "https://www.tremdocorcovado.rio/"
+   "fonte": "https://www.tremdocorcovado.rio/",
+   "lat": -22.952352,
+   "lon": -43.2114467
   },
   {
    "id": "santa-teresa",
@@ -326,7 +344,9 @@
    "horario": "Bonde 8h–17h dias úteis, 9h–17h fins de semana",
    "como_chegar": "Ônibus ao Centro, estação Carioca",
    "nota": "Descer pela Selarón até a Lapa, de dia",
-   "fonte": ""
+   "fonte": "",
+   "lat": -22.9178319,
+   "lon": -43.1823262
   },
   {
    "id": "feira-yabas",
@@ -336,7 +356,9 @@
    "horario": "2º domingo, a partir das 13h",
    "como_chegar": "Oswaldo Cruz (trem/aplicativo)",
    "nota": "",
-   "fonte": "https://catracalivre.com.br/gira/rodas-de-samba-tradicionais-no-rio/"
+   "fonte": "https://catracalivre.com.br/gira/rodas-de-samba-tradicionais-no-rio/",
+   "lat": -22.8678684,
+   "lon": -43.344307
   },
   {
    "id": "pedra-do-sal",
@@ -346,7 +368,9 @@
    "horario": "Segunda 19h–23h",
    "como_chegar": "Centro, Largo João da Baiana",
    "nota": "",
-   "fonte": "https://catracalivre.com.br/gira/rodas-de-samba-tradicionais-no-rio/"
+   "fonte": "https://catracalivre.com.br/gira/rodas-de-samba-tradicionais-no-rio/",
+   "lat": -22.8979788,
+   "lon": -43.185326
   },
   {
    "id": "bip-bip",
@@ -356,7 +380,9 @@
    "horario": "Ter–qui a partir das 20h; dom a partir das 19h",
    "como_chegar": "Copacabana",
    "nota": "Bebida no balcão",
-   "fonte": ""
+   "fonte": "",
+   "lat": -22.9798188,
+   "lon": -43.190373
   },
   {
    "id": "floresta-tijuca",
@@ -366,7 +392,9 @@
    "horario": "Pedestres 6h–17h; trilhas até 15h",
    "como_chegar": "Ônibus até a Praça Afonso Viseu (baldeação) ou aplicativo",
    "nota": "Dia inteiro",
-   "fonte": "https://www.riotur.rio/en/things-to-do/tijuca-national-park"
+   "fonte": "https://www.riotur.rio/en/things-to-do/tijuca-national-park",
+   "lat": -22.95877,
+   "lon": -43.2772583
   },
   {
    "id": "vista-chinesa",
@@ -376,7 +404,9 @@
    "horario": "Estrada fechada a carros 7h–19h fins de semana",
    "como_chegar": "A pé pela Estrada Dona Castorina, passando pelo IMPA",
    "nota": "Subida forte; ir acompanhado",
-   "fonte": "https://parquenacionaldatijuca.rio/locais/vista-chinesa/"
+   "fonte": "https://parquenacionaldatijuca.rio/locais/vista-chinesa/",
+   "lat": -22.9732729,
+   "lon": -43.2494502
   },
   {
    "id": "dois-irmaos",
@@ -386,7 +416,9 @@
    "horario": "De dia",
    "como_chegar": "Vidigal (Av. Niemeyer)",
    "nota": "Riotur recomenda guia morador",
-   "fonte": "https://riotur.rio/que_fazer/morrodoisirmaos/"
+   "fonte": "https://riotur.rio/que_fazer/morrodoisirmaos/",
+   "lat": -22.995907,
+   "lon": -43.2462712
   },
   {
    "id": "paqueta",
@@ -396,7 +428,9 @@
    "horario": "Conferir horários da volta",
    "como_chegar": "Barca da Praça XV, ~1h",
    "nota": "Ilha sem carros",
-   "fonte": ""
+   "fonte": "",
+   "lat": -22.7660822,
+   "lon": -43.1080757
   },
   {
    "id": "ensaios-tecnicos",
@@ -406,7 +440,9 @@
    "horario": "23/1 20h, 24/1 19h, 30/1 20h, 31/1 17h/19h",
    "como_chegar": "Metrô até Praça Onze/Central",
    "nota": "",
-   "fonte": "https://diariodorio.com/carnaval/2026/09/10/liesa-divulga-calendario-dos-ensaios-tecnicos-para-o-rio-carnaval-2027.html"
+   "fonte": "https://diariodorio.com/carnaval/2026/09/10/liesa-divulga-calendario-dos-ensaios-tecnicos-para-o-rio-carnaval-2027.html",
+   "lat": -22.9114522,
+   "lon": -43.196804
   },
   {
    "id": "carnaval",
@@ -426,7 +462,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 20–40",
    "nota": "R. Jardim Botânico, 612; abre 7h",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9636191,
+   "lon": -43.2170918
   },
   {
    "nome": "The Coffee",
@@ -434,7 +472,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 20–40",
    "nota": "R. Jardim Botânico, 568; abre 9h",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9626401,
+   "lon": -43.2162787
   },
   {
    "nome": "La Bicyclette",
@@ -442,7 +482,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 40–120",
    "nota": "R. Pacheco Leão, 320; abre 8h",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9651182,
+   "lon": -43.2226353
   },
   {
    "nome": "Absurda Horto",
@@ -450,7 +492,9 @@
    "bairro": "Horto",
    "ticket": "R$ 40–100",
    "nota": "R. Pacheco Leão, 792; ter–qui só a partir das 11h",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9653246,
+   "lon": -43.2267229
   },
   {
    "nome": "Empório Jardim",
@@ -458,7 +502,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 60–80",
    "nota": "R. Visconde da Graça, 51",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9639302,
+   "lon": -43.2180045
   },
   {
    "nome": "Restaurante Jota",
@@ -466,7 +512,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 20–40",
    "nota": "Por quilo, seg–sex 11h–15h; R. Lopes Quintas, 274",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9642118,
+   "lon": -43.2210351
   },
   {
    "nome": "Globar",
@@ -474,7 +522,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 40–60",
    "nota": "Pratos executivos; R. Von Martius, 325",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9647058,
+   "lon": -43.2227271
   },
   {
    "nome": "Jóia Carioca",
@@ -482,7 +532,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 40–60",
    "nota": "R. Jardim Botânico, 594",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9631995,
+   "lon": -43.2167919
   },
   {
    "nome": "Bibi Sucos",
@@ -490,7 +542,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 60–80",
    "nota": "Até 23h30",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9640041,
+   "lon": -43.2175368
   },
   {
    "nome": "Filé de Ouro",
@@ -498,7 +552,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 100–200",
    "nota": "Clássico, ocasião",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9662024,
+   "lon": -43.2190712
   },
   {
    "nome": "Boteco Belmonte",
@@ -506,7 +562,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 40–140",
    "nota": "R. Jardim Botânico, 617",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9642393,
+   "lon": -43.2171441
   },
   {
    "nome": "Ella Pizzaria",
@@ -514,7 +572,9 @@
    "bairro": "Jardim Botânico",
    "ticket": "R$ 60–140",
    "nota": "R. Pacheco Leão, 102",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9660624,
+   "lon": -43.2203403
   },
   {
    "nome": "Eleninha",
@@ -522,7 +582,9 @@
    "bairro": "Horto",
    "ticket": "",
    "nota": "Drinques e música; R. Pacheco Leão, 780",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9653188,
+   "lon": -43.2266234
   },
   {
    "nome": "Gonza",
@@ -530,13 +592,19 @@
    "bairro": "Horto",
    "ticket": "acima de R$ 200",
    "nota": "Ocasião especial",
-   "fonte": "Google Maps, 28/12/2026"
+   "fonte": "Google Maps, 28/12/2026",
+   "lat": -22.9652725,
+   "lon": -43.2275135
   }
+ ],
+ "impa": [
+  -22.9660294,
+  -43.237577
  ],
  "dicas": [
   {
    "tema": "clima",
-   "texto": "Máximas ~31 °C, muitos dias acima de 35 °C; pancadas no fim da tarde. Trilhas cedo; museus nas horas quentes."
+   "texto": "Máximas ~31 °C, muitos dias acima de 35 °C; pancadas no fim da tarde. Trilhas cedo; museus nas horas quentes. SMS com o seu CEP para 40199 ativa os alertas da Defesa Civil."
   },
   {
    "tema": "clima",

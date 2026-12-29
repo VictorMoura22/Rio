@@ -110,5 +110,85 @@
   "licenca": "https://creativecommons.org/licenses/by/2.0/",
   "w": 1024,
   "h": 621
+ },
+ "centro": {
+  "titulo": "Rio de Janeiro",
+  "autor": "Kevin Coles",
+  "url": "https://www.flickr.com/photos/kcjc/452712248",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 768
+ },
+ "mar": {
+  "titulo": "MAR - Art Museum of Rio de Janeiro (17)",
+  "autor": "Jorge Brazil",
+  "url": "https://www.flickr.com/photos/viajor/15725848071",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 768
+ },
+ "mac": {
+  "titulo": "Museu de Arte Contemporânea de Niterói",
+  "autor": "Rodrigo Soldon",
+  "url": "https://www.flickr.com/photos/soldon/3214991031",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 768
+ },
+ "yabas": {
+  "titulo": "G.R.E.S Portela Samba School  Rio Carnaval 2012 16",
+  "autor": "Carnaval.com Studios",
+  "url": "https://www.flickr.com/photos/aforum/6849545278",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 819
+ },
+ "pedra-do-sal": {
+  "titulo": "Pedra do Sal. Birthplace of Samba!!",
+  "autor": "Matt  Spurr",
+  "url": "https://www.flickr.com/photos/50548240@N06/15166967581",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 1024
+ },
+ "calcadao": {
+  "titulo": "Copacabana",
+  "autor": "Sheila Tostes",
+  "url": "https://www.flickr.com/photos/sheilatostes/626560532",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 684
+ },
+ "floresta": {
+  "titulo": "Tijuca national park",
+  "autor": "Leandro Neumann Ciuffo",
+  "url": "https://www.flickr.com/photos/leandrociuffo/12550948215",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 820
+ },
+ "baia": {
+  "titulo": "Rio de Janeiro.",
+  "autor": "Naiane Mello",
+  "url": "https://www.flickr.com/photos/dallion/1607439572",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 768
+ },
+ "sambodromo": {
+  "titulo": "Portela 2013 02",
+  "autor": "Luiz Fernando Reis",
+  "url": "https://www.flickr.com/photos/7477245@N05/11766431833",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 996,
+  "h": 708
+ },
+ "carnaval-aguia": {
+  "titulo": "Carnaval 2014 - Portela - Rio de Janeiro",
+  "autor": "Nicolas de Camaret",
+  "url": "https://www.flickr.com/photos/ndecam/12982152574",
+  "licenca": "https://creativecommons.org/licenses/by/2.0/",
+  "w": 1024,
+  "h": 683
  }
 }
