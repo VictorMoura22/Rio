@@ -1,29 +1,26 @@
 import { createRoot } from 'react-dom/client'
 import { MotionConfig } from 'motion/react'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import './fontes.css'
-import './base.css'
-import { A } from './amostras/A'
-import { B } from './amostras/B'
-import { C } from './amostras/C'
-
-const amostras = { a: ['Modernismo Carioca', A], b: ['Caderno de Campo', B], c: ['Rio Noturno', C] } as const
-type Id = keyof typeof amostras
-const daUrl = (): Id => { const h = location.hash.slice(1); return h in amostras ? h as Id : 'a' }
+import './site.css'
+import { Creditos } from './Creditos'
+import { passeios } from './dados'
+import { Dia } from './secoes/Dia'
+import { Passeios } from './secoes/Passeios'
+import { Dias } from './secoes/Dias'
+import { Curva } from './secoes/Curva'
+import { Cardapio } from './secoes/Cardapio'
 
 function App() {
-  const [id, setId] = useState<Id>(daUrl)
-  useEffect(() => {
-    const f = () => { setId(daUrl()); scrollTo(0, 0) }
-    addEventListener('hashchange', f); return () => removeEventListener('hashchange', f)
-  }, [])
-  const Amostra = amostras[id][1]
+  const [passeio, setPasseio] = useState(3)
+  const abrir = (id: string) => {
+    setPasseio(passeios.findIndex(p => p.id === id))
+    document.getElementById('passeios')!.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' })
+  }
   return <MotionConfig reducedMotion="user">
-    <Amostra key={id} />
-    <nav className="troca" aria-label="Amostras">
-      {(Object.keys(amostras) as Id[]).map(k =>
-        <a key={k} href={'#' + k} aria-current={k === id ? 'page' : undefined}><b>{k.toUpperCase()}</b><span>{amostras[k][0]}</span></a>)}
-    </nav>
+    <main><Dia /><Passeios i={passeio} setI={setPasseio} /><Dias abrir={abrir} /><Curva /><Cardapio /></main>
+    <footer><Creditos /></footer>
+    <nav aria-label="Seções"><a href="#dia">Um dia</a><a href="#passeios">Passeios</a><a href="#dias">58 dias</a><a href="#curva">A curva</a><a href="#comer">Comer</a></nav>
   </MotionConfig>
 }
 createRoot(document.getElementById('root')!).render(<App />)
