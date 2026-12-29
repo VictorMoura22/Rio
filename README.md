@@ -11,6 +11,6 @@ Site do verão no Rio, em React com Motion. Horários, gastos e passeios feitos 
 - `src/dados/index.ts`: fichas curtas dos passeios e grupos do carrossel
 - `src/fotos/`: para trocar uma foto, substitua o arquivo com o mesmo nome e tire o crédito dela de `src/dados/creditos.json`
 
-O envio para a branch publica o site (`.github/workflows/pages.yml`). Na primeira vez: Settings, Pages, Source: GitHub Actions.
+Publicado na Vercel (`vercel.json`): cada envio para a branch de produção atualiza o site.
 
 Fotos provisórias sob CC BY 2.0. Mapa: © OpenStreetMap contributors (ODbL), via Overture Maps.
