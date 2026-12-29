@@ -16,6 +16,7 @@ export function Dias({ abrir }: { abrir: (id: string) => void }) {
     <div className="rolo" ref={ref} tabIndex={0} role="group" aria-label="Dias da viagem">{dias.map((d, i) => <article key={i} className={d.tipo}>
       <p>{d.semana}</p><b>{d.n}</b><p>{MESES[d.mes]}</p>
       <p className="ev">{d.eventos[0] ?? (d.programa.length ? '' : nomeTipo[d.tipo])}</p>
+      {d.tipo === 'carnaval' && dias[i - 1].tipo !== 'carnaval' && <p className="ev">{d.programa[0].nota}.</p>}
       {d.programa.filter(p => p.id !== 'carnaval').map((p, k) => comFicha.has(p.id) ? <button key={k} className="pr" onClick={() => abrir(p.id)}>{p.nome}</button> : <p key={k} className="pr">{p.nome}</p>)}
     </article>)}</div>
   </section>

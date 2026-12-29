@@ -47,14 +47,6 @@
   "w": 1024,
   "h": 768
  },
- "leblon": {
-  "titulo": "Rio de Janeiro - Brazil-125-",
-  "autor": "RyanMBevan",
-  "url": "https://www.flickr.com/photos/110331586@N06/11159073205",
-  "licenca": "https://creativecommons.org/licenses/by/2.0/",
-  "w": 1024,
-  "h": 576
- },
  "bondinho": {
   "titulo": "Rio de Janeiro - Brazil-127-",
   "autor": "RyanMBevan",
@@ -95,14 +87,6 @@
   "w": 1024,
   "h": 683
  },
- "centro": {
-  "titulo": "Rio de Janeiro",
-  "autor": "Kevin Coles",
-  "url": "https://www.flickr.com/photos/kcjc/452712248",
-  "licenca": "https://creativecommons.org/licenses/by/2.0/",
-  "w": 1024,
-  "h": 768
- },
  "vista-chinesa": {
   "titulo": "Vista Chinesa-Rio de Janeiro-BR",
   "autor": "Edmir Silvestre",
@@ -126,13 +110,5 @@
   "licenca": "https://creativecommons.org/licenses/by/2.0/",
   "w": 1024,
   "h": 621
- },
- "guarda-sois": {
-  "titulo": "Ipanema Beach, RIO",
-  "autor": "keetr",
-  "url": "https://www.flickr.com/photos/hellokitae/4260530919",
-  "licenca": "https://creativecommons.org/licenses/by/2.0/",
-  "w": 1024,
-  "h": 680
  }
 }

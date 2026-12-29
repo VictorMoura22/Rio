@@ -48,7 +48,7 @@ function Quadro({ p, i, c }: { p: MotionValue<number>; i: number; c: Cena }) {
 export function Dia() {
   const ref = useRef<HTMLElement>(null)
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ['start start', 'end end'] })
-  const relogio = useTransform(p, v => entre(v, PASSO * .3, PASSO * .6))
+  const relogio = useTransform(p, v => entre(v, PASSO * .62, PASSO * .85))
   const [h, setH] = useState(marcos[0])
   useMotionValueEvent(p, 'change', v => {
     const f = v * (N - 1), i = Math.min(Math.floor(f), N - 2), u = f - i, s = u * u * (3 - 2 * u)
