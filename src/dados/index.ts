@@ -4,6 +4,7 @@ import creditos from './creditos.json'
 const urls = import.meta.glob<string>('../fotos/*', { eager: true, query: '?url', import: 'default' })
 export type Foto = keyof typeof creditos
 export const foto = (f: Foto) => urls[`../fotos/${f}.jpg`]
+export const todasAsFotos = Object.values(urls)
 export const recorte = urls['../fotos/corcovado-recorte.webp']
 export const fotosCreditadas = Object.values(creditos)
 

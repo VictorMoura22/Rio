@@ -5,7 +5,7 @@ import './fontes.css'
 import './site.css'
 import { Copia } from './Copia'
 import { Creditos } from './Creditos'
-import { atualizado, curta } from './dados'
+import { atualizado, curta, todasAsFotos } from './dados'
 import { Dia } from './secoes/Dia'
 import { Passeios } from './secoes/Passeios'
 import { Dias } from './secoes/Dias'
@@ -43,4 +43,9 @@ function App() {
   </MotionConfig>
 }
 createRoot(document.getElementById('root')!).render(<App />)
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('./sw.js').catch(() => { /* quadro isolado: segue sem modo offline */ })
+// Depois da primeira visita, guarda a página, o código e todas as fotos para abrir sem sinal.
+if ('serviceWorker' in navigator && 'caches' in window && (location.protocol === 'https:' || location.hostname === 'localhost'))
+  navigator.serviceWorker.register('./sw.js').then(() => navigator.serviceWorker.ready).then(async () => {
+    const c = await caches.open('rio-1'), codigo = [...document.scripts].map(x => x.src).filter(x => x.startsWith(location.origin))
+    for (const u of [location.pathname, ...codigo, ...todasAsFotos]) if (!(await c.match(u))) await c.add(u)
+  }).catch(() => { /* quadro isolado ou sem espaço: segue sem modo offline */ })
