@@ -1,0 +1,690 @@
+{
+ "atualizado": "2026-12-28",
+ "chegada": "2027-01-01",
+ "saida": "2027-02-27",
+ "curso": {
+  "inicio": "2027-01-11",
+  "fim": "2027-02-26",
+  "nota": "Geometria Diferencial, início confirmado em 11/01 (curso adiado). Dias e horário das aulas: o IMPA ainda não publicou"
+ },
+ "datas": [
+  {
+   "data": "2027-01-01",
+   "nome": "Chegada ao Rio",
+   "nota": "Feriado de Ano-Novo; Jardim Botânico fechado"
+  },
+  {
+   "data": "2027-01-20",
+   "nome": "São Sebastião",
+   "nota": "Feriado municipal, padroeiro do Rio"
+  },
+  {
+   "data": "2027-02-06",
+   "fim": "2027-02-10",
+   "nome": "Carnaval",
+   "nota": "Sábado 6 a Quarta de Cinzas 10/02"
+  },
+  {
+   "data": "2027-02-27",
+   "nome": "Partida do Rio",
+   "nota": ""
+  },
+  {
+   "data": "2027-01-18",
+   "nome": "Fim das inscrições em disciplinas (site do IMPA)",
+   "nota": "Inscrições de 15/12 a 18/01"
+  },
+  {
+   "data": "2027-02-01",
+   "nome": "Último dia para cancelar disciplina (site do IMPA)",
+   "nota": ""
+  },
+  {
+   "data": "2027-01-04",
+   "nome": "Burocracias no IMPA",
+   "nota": "Sem horário definido"
+  },
+  {
+   "data": "2027-01-11",
+   "nome": "Início das aulas de Geometria Diferencial",
+   "nota": "Confirmado (curso adiado); dias e horário a publicar pelo IMPA"
+  },
+  {
+   "data": "2027-01-16",
+   "nome": "Início do Carnaval de rua oficial",
+   "nota": "Programação oficial 2027 deve sair por volta de meados de janeiro"
+  },
+  {
+   "data": "2027-01-23",
+   "nome": "Ensaio técnico grátis no Sambódromo",
+   "nota": "Sáb 20h; também dom 24/1 19h, sáb 30/1 20h, dom 31/1 (Lavagem 17h, ensaio 19h)"
+  },
+  {
+   "data": "2027-02-02",
+   "nome": "Dia de Iemanjá no Arpoador",
+   "nota": "Cortejo às 16h (padrão de 2026, confirmar)"
+  },
+  {
+   "data": "2027-02-13",
+   "nome": "Desfile das Campeãs",
+   "nota": "Sambódromo, pago"
+  }
+ ],
+ "fins_de_semana": [
+  {
+   "inicio": "2027-01-02",
+   "fim": "2027-01-03",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "jardim-botanico",
+     "nota": "De manhã; depois Parque Lage e pôr do sol na Lagoa"
+    },
+    {
+     "dia": "sáb",
+     "passeio_id": "parque-lage",
+     "nota": ""
+    },
+    {
+     "dia": "dom",
+     "passeio_id": "ipanema-arpoador",
+     "nota": "Praia cedo, Travessa de Ipanema, pôr do sol no Arpoador"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-01-04",
+   "fim": "2027-01-08",
+   "plano": [
+    {
+     "dia": "ter",
+     "passeio_id": "mar",
+     "nota": "MAR grátis na terça; Museu do Amanhã ao lado; à tarde Real Gabinete, Leonardo da Vinci e Folha Seca, tudo no Centro"
+    },
+    {
+     "dia": "qua",
+     "passeio_id": "mac-niteroi",
+     "nota": "Grátis na quarta; de manhã o CCBB, ao lado da barca da Praça XV"
+    },
+    {
+     "dia": "qui",
+     "passeio_id": "urca",
+     "nota": "Pista Cláudio Coutinho, Morro da Urca, Praia Vermelha, Bar Urca"
+    },
+    {
+     "dia": "sex",
+     "passeio_id": "cristo-trilha",
+     "nota": "Em grupo e cedo; alternativa Pedra Bonita"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-01-09",
+   "fim": "2027-01-10",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "santa-teresa",
+     "nota": "Bonde, Parque das Ruínas, Selarón até a Lapa"
+    },
+    {
+     "dia": "dom",
+     "passeio_id": "feira-yabas",
+     "nota": "2º domingo; ou descanso antes das aulas"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-01-16",
+   "fim": "2027-01-17",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "floresta-tijuca",
+     "nota": "Dia inteiro; primeiros blocos de rua"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-01-20",
+   "fim": "2027-01-20",
+   "plano": [
+    {
+     "dia": "qua",
+     "passeio_id": "paqueta",
+     "nota": "Feriado de São Sebastião, se não houver aula"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-01-23",
+   "fim": "2027-01-24",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "dois-irmaos",
+     "nota": "De manhã"
+    },
+    {
+     "dia": "sáb",
+     "passeio_id": "ensaios-tecnicos",
+     "nota": "Sáb 20h, dom 19h"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-01-30",
+   "fim": "2027-01-31",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "lagoa",
+     "nota": "Volta completa e praia"
+    },
+    {
+     "dia": "dom",
+     "passeio_id": "ensaios-tecnicos",
+     "nota": "Lavagem da Sapucaí 17h"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-02-06",
+   "fim": "2027-02-10",
+   "plano": [
+    {
+     "dia": "sáb–qua",
+     "passeio_id": "carnaval",
+     "nota": "Blocos do JB e de Ipanema; Fan Fest grátis em Copacabana; reservar 1 ou 2 dias para estudo"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-02-13",
+   "fim": "2027-02-14",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "vista-chinesa",
+     "nota": "Subida pela Dona Castorina"
+    },
+    {
+     "dia": "dom",
+     "passeio_id": "feira-yabas",
+     "nota": "2º domingo"
+    }
+   ]
+  },
+  {
+   "inicio": "2027-02-20",
+   "fim": "2027-02-21",
+   "plano": [
+    {
+     "dia": "sáb",
+     "passeio_id": "jardim-botanico",
+     "nota": "Leve, perto das provas (supostas em 22–26/2); Janela Livraria, praia curta"
+    }
+   ]
+  }
+ ],
+ "passeios": [
+  {
+   "id": "jardim-botanico",
+   "nome": "Jardim Botânico",
+   "categoria": "outro",
+   "custo": "R$ 40 / meia R$ 20 (estudante com comprovante de matrícula); bilheteria sem Pix e sem crédito",
+   "horario": "Qui–ter 8h–17h; qua 11h–17h; Museu grátis, fechado às quartas",
+   "como_chegar": "A pé, ~700 m",
+   "nota": "Associação AAJB permite entrar 6h–18h (preço não confirmado)",
+   "fonte": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/horarios-e-ingressos"
+  },
+  {
+   "id": "parque-lage",
+   "nome": "Parque Lage",
+   "categoria": "outro",
+   "custo": "grátis",
+   "horario": "8h–18h; trilha do Corcovado até 15h",
+   "como_chegar": "A pé pela R. Jardim Botânico, ~1,5 km",
+   "nota": "",
+   "fonte": "https://parquenacionaldatijuca.rio/"
+  },
+  {
+   "id": "lagoa",
+   "nome": "Lagoa Rodrigo de Freitas",
+   "categoria": "outro",
+   "custo": "grátis",
+   "horario": "livre; evitar à noite",
+   "como_chegar": "A pé, ~1,5 km até a ciclovia",
+   "nota": "Ciclovia de 7,5 km",
+   "fonte": ""
+  },
+  {
+   "id": "ipanema-arpoador",
+   "nome": "Ipanema e Arpoador",
+   "categoria": "praia",
+   "custo": "grátis",
+   "horario": "praia antes das 10h ou após 16h",
+   "como_chegar": "Ônibus (R$ 5) ou bicicleta pela Lagoa",
+   "nota": "Chegar 40 min antes do pôr do sol na Pedra do Arpoador",
+   "fonte": ""
+  },
+  {
+   "id": "centro-livrarias",
+   "nome": "Centro: Real Gabinete, livrarias e CCBB",
+   "categoria": "livraria",
+   "custo": "grátis",
+   "horario": "Real Gabinete seg–sex 10h–17h; CCBB fecha às terças; Leonardo da Vinci sáb só até 13h30",
+   "como_chegar": "Ônibus 105 ou 309 até o Centro",
+   "nota": "Folha Seca: R. do Ouvidor, 37",
+   "fonte": "https://www.tupi.fm/?p=2013218"
+  },
+  {
+   "id": "mar",
+   "nome": "MAR e Museu do Amanhã",
+   "categoria": "museu",
+   "custo": "MAR R$ 10 meia, grátis às terças; Museu do Amanhã R$ 20 meia (R$ 10 no dia 10)",
+   "horario": "MAR 11h–18h, fecha às quartas, só cartão; Museu do Amanhã 10h–18h (dia de fechamento divergente)",
+   "como_chegar": "Ônibus ao Centro + VLT até Praça Mauá",
+   "nota": "",
+   "fonte": "https://museudoamanha.org.br/en/welcome"
+  },
+  {
+   "id": "mac-niteroi",
+   "nome": "MAC Niterói",
+   "categoria": "museu",
+   "custo": "R$ 10 meia (só dinheiro); grátis às quartas; barca R$ 5",
+   "horario": "Ter–dom 10h–18h",
+   "como_chegar": "Ônibus ao Centro, barca Praça XV–Araribóia",
+   "nota": "Pôr do sol com vista do Rio",
+   "fonte": "https://folhadoleste.com.br/mac-niteroi-30-anos-exposicoes/"
+  },
+  {
+   "id": "urca",
+   "nome": "Urca: Pista Cláudio Coutinho e Morro da Urca",
+   "categoria": "trilha",
+   "custo": "grátis; bondinho do Pão de Açúcar a partir de R$ 205 (meia ~R$ 102)",
+   "horario": "Pista ~6h–18h; bondinho 8h–21h",
+   "como_chegar": "548 até metrô Botafogo + 513 até a Urca",
+   "nota": "Fechar na Praia Vermelha e no Bar Urca",
+   "fonte": "https://bondinho.com.br/ingresso-bondinho"
+  },
+  {
+   "id": "cristo-trilha",
+   "nome": "Cristo Redentor",
+   "categoria": "trilha",
+   "custo": "Trilha + acesso ~R$ 32 com desconto (blog); trem R$ 107 estudante",
+   "horario": "Trilha do Parque Lage até 15h; trem 8h–19h",
+   "como_chegar": "A pé até o Parque Lage",
+   "nota": "Não subir sozinho (há roubos); ir cedo",
+   "fonte": "https://www.tremdocorcovado.rio/"
+  },
+  {
+   "id": "santa-teresa",
+   "nome": "Santa Teresa: bonde, Parque das Ruínas, Selarón",
+   "categoria": "outro",
+   "custo": "Bonde R$ 20 ida e volta",
+   "horario": "Bonde 8h–17h dias úteis, 9h–17h fins de semana",
+   "como_chegar": "Ônibus ao Centro, estação Carioca",
+   "nota": "Descer pela Selarón até a Lapa, de dia",
+   "fonte": ""
+  },
+  {
+   "id": "feira-yabas",
+   "nome": "Feira das Yabás",
+   "categoria": "samba-boteco",
+   "custo": "grátis",
+   "horario": "2º domingo, a partir das 13h",
+   "como_chegar": "Oswaldo Cruz (trem/aplicativo)",
+   "nota": "",
+   "fonte": "https://catracalivre.com.br/gira/rodas-de-samba-tradicionais-no-rio/"
+  },
+  {
+   "id": "pedra-do-sal",
+   "nome": "Samba da Pedra do Sal",
+   "categoria": "samba-boteco",
+   "custo": "grátis",
+   "horario": "Segunda 19h–23h",
+   "como_chegar": "Centro, Largo João da Baiana",
+   "nota": "",
+   "fonte": "https://catracalivre.com.br/gira/rodas-de-samba-tradicionais-no-rio/"
+  },
+  {
+   "id": "bip-bip",
+   "nome": "Bip Bip",
+   "categoria": "samba-boteco",
+   "custo": "barato",
+   "horario": "Ter–qui a partir das 20h; dom a partir das 19h",
+   "como_chegar": "Copacabana",
+   "nota": "Bebida no balcão",
+   "fonte": ""
+  },
+  {
+   "id": "floresta-tijuca",
+   "nome": "Floresta da Tijuca: Cascatinha e Pico da Tijuca",
+   "categoria": "trilha",
+   "custo": "grátis",
+   "horario": "Pedestres 6h–17h; trilhas até 15h",
+   "como_chegar": "Ônibus até a Praça Afonso Viseu (baldeação) ou aplicativo",
+   "nota": "Dia inteiro",
+   "fonte": "https://www.riotur.rio/en/things-to-do/tijuca-national-park"
+  },
+  {
+   "id": "vista-chinesa",
+   "nome": "Vista Chinesa",
+   "categoria": "trilha",
+   "custo": "grátis",
+   "horario": "Estrada fechada a carros 7h–19h fins de semana",
+   "como_chegar": "A pé pela Estrada Dona Castorina, passando pelo IMPA",
+   "nota": "Subida forte; ir acompanhado",
+   "fonte": "https://parquenacionaldatijuca.rio/locais/vista-chinesa/"
+  },
+  {
+   "id": "dois-irmaos",
+   "nome": "Morro Dois Irmãos",
+   "categoria": "trilha",
+   "custo": "grátis",
+   "horario": "De dia",
+   "como_chegar": "Vidigal (Av. Niemeyer)",
+   "nota": "Riotur recomenda guia morador",
+   "fonte": "https://riotur.rio/que_fazer/morrodoisirmaos/"
+  },
+  {
+   "id": "paqueta",
+   "nome": "Ilha de Paquetá",
+   "categoria": "outro",
+   "custo": "Barca R$ 5",
+   "horario": "Conferir horários da volta",
+   "como_chegar": "Barca da Praça XV, ~1h",
+   "nota": "Ilha sem carros",
+   "fonte": ""
+  },
+  {
+   "id": "ensaios-tecnicos",
+   "nome": "Ensaios técnicos no Sambódromo",
+   "categoria": "samba-boteco",
+   "custo": "grátis",
+   "horario": "23/1 20h, 24/1 19h, 30/1 20h, 31/1 17h/19h",
+   "como_chegar": "Metrô até Praça Onze/Central",
+   "nota": "",
+   "fonte": "https://diariodorio.com/carnaval/2026/09/10/liesa-divulga-calendario-dos-ensaios-tecnicos-para-o-rio-carnaval-2027.html"
+  },
+  {
+   "id": "carnaval",
+   "nome": "Carnaval 2027",
+   "categoria": "samba-boteco",
+   "custo": "blocos e Fan Fest grátis; Sapucaí R$ 125 meia",
+   "horario": "6 a 10/2",
+   "como_chegar": "",
+   "nota": "Fan Fest exige ingresso no app Rio Carnaval",
+   "fonte": "https://diariodorio.com/carnaval/2026/12/15/carnaval-fan-fest-retorna-a-copacabana-em-2027-com-dez-dias-de-programacao-gratuita.html"
+  }
+ ],
+ "comer": [
+  {
+   "nome": "Grano & Farina",
+   "tipo": "café",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 20–40",
+   "nota": "R. Jardim Botânico, 612; abre 7h",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "The Coffee",
+   "tipo": "café",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 20–40",
+   "nota": "R. Jardim Botânico, 568; abre 9h",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "La Bicyclette",
+   "tipo": "café",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 40–120",
+   "nota": "R. Pacheco Leão, 320; abre 8h",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Absurda Horto",
+   "tipo": "café",
+   "bairro": "Horto",
+   "ticket": "R$ 40–100",
+   "nota": "R. Pacheco Leão, 792; ter–qui só a partir das 11h",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Empório Jardim",
+   "tipo": "café",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 60–80",
+   "nota": "R. Visconde da Graça, 51",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Restaurante Jota",
+   "tipo": "almoço",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 20–40",
+   "nota": "Por quilo, seg–sex 11h–15h; R. Lopes Quintas, 274",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Globar",
+   "tipo": "almoço",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 40–60",
+   "nota": "Pratos executivos; R. Von Martius, 325",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Jóia Carioca",
+   "tipo": "almoço",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 40–60",
+   "nota": "R. Jardim Botânico, 594",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Bibi Sucos",
+   "tipo": "almoço",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 60–80",
+   "nota": "Até 23h30",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Filé de Ouro",
+   "tipo": "almoço",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 100–200",
+   "nota": "Clássico, ocasião",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Boteco Belmonte",
+   "tipo": "boteco",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 40–140",
+   "nota": "R. Jardim Botânico, 617",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Ella Pizzaria",
+   "tipo": "jantar",
+   "bairro": "Jardim Botânico",
+   "ticket": "R$ 60–140",
+   "nota": "R. Pacheco Leão, 102",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Eleninha",
+   "tipo": "boteco",
+   "bairro": "Horto",
+   "ticket": "",
+   "nota": "Drinques e música; R. Pacheco Leão, 780",
+   "fonte": "Google Maps, 28/12/2026"
+  },
+  {
+   "nome": "Gonza",
+   "tipo": "jantar",
+   "bairro": "Horto",
+   "ticket": "acima de R$ 200",
+   "nota": "Ocasião especial",
+   "fonte": "Google Maps, 28/12/2026"
+  }
+ ],
+ "dicas": [
+  {
+   "tema": "clima",
+   "texto": "Máximas ~31 °C, muitos dias acima de 35 °C; pancadas no fim da tarde. Trilhas cedo; museus nas horas quentes."
+  },
+  {
+   "tema": "clima",
+   "texto": "R. Jardim Botânico, Pacheco Leão e Epitácio Pessoa alagam em temporais; esperar passar."
+  },
+  {
+   "tema": "transporte",
+   "texto": "Ônibus/BRT/VLT R$ 5,00; metrô R$ 7,90 (valores de 2026). Cartão Jaé grátis pelo app; Bilhete Único dá 2 viagens por R$ 5. Metrô Gávea só em 2028."
+  },
+  {
+   "tema": "segurança",
+   "texto": "Celular guardado; trilha sempre acompanhado e com luz; Centro e Lapa esvaziam à noite e aos domingos; evitar Lagoa e areia depois de escurecer. Polícia 190, SAMU 192, Bombeiros 193 (resgate em trilha)."
+  },
+  {
+   "tema": "carnaval",
+   "texto": "Programação oficial dos blocos 2027 sai por volta de meados de janeiro; Ilha Fiscal e bonde costumam parar no Carnaval."
+  }
+ ],
+ "agenda": [
+  {
+   "nome": "MAR (Museu de Arte do Rio)",
+   "dia_semana": "ter",
+   "horario": "11h–18h (última entrada 17h)",
+   "onde": "Praça Mauá, Centro",
+   "custo": "grátis",
+   "nota": "Grátis às terças; nos outros dias R$ 10 meia; fecha às quartas; só cartão",
+   "fonte": "https://museudeartedorio.org.br/visite/horarios-e-ingresso/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "MAC Niterói",
+   "dia_semana": "qua",
+   "horario": "10h–18h (última entrada 17h30)",
+   "onde": "Mirante da Boa Viagem, Niterói (barca R$ 5)",
+   "custo": "grátis",
+   "nota": "Grátis para todos às quartas",
+   "fonte": "https://niteroi.rj.gov.br/museus/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "CCBB Rio",
+   "dia_semana": "qua a seg",
+   "horario": "9h–20h",
+   "onde": "R. Primeiro de Março, 66, Centro",
+   "custo": "grátis",
+   "nota": "Todas as exposições grátis; fecha às terças. Gordon Parks até 8/3/2027",
+   "fonte": "https://ccbb.com.br/rio-de-janeiro/servicos/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Museu Histórico Nacional",
+   "dia_semana": "qua a dom",
+   "horario": "10h–18h (última entrada 17h)",
+   "onde": "Praça Marechal Âncora, Centro",
+   "custo": "grátis",
+   "nota": "Parcialmente aberto",
+   "fonte": "https://www.gov.br/museus/pt-br/museus-ibram/museu-historico-nacional",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Museu do Jardim Botânico",
+   "dia_semana": "qui a ter",
+   "horario": "10h–18h (última entrada 17h)",
+   "onde": "R. Jardim Botânico, 1008",
+   "custo": "grátis",
+   "nota": "Retirar ingresso no site; fecha às quartas",
+   "fonte": "https://www.gov.br/jbrj/pt-br/assuntos/visitacao/ingressos",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Roda de Samba da Pedra do Sal",
+   "dia_semana": "seg",
+   "horario": "19h–0h",
+   "onde": "Pedra do Sal, Saúde (Centro)",
+   "custo": "grátis",
+   "nota": "Página da Riotur é de 2024; confirmar no perfil da roda",
+   "fonte": "https://riotur.rio/evento/roda-de-samba-da-pedra-do-sal-toda-2afeira/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Feira das Yabás",
+   "data": "2027-01-10",
+   "horario": "a partir das 13h",
+   "onde": "Praça Paulo da Portela, Oswaldo Cruz",
+   "custo": "grátis",
+   "nota": "Todo 2º domingo do mês (10/1 e 14/2); página da Riotur é de 2024",
+   "fonte": "https://riotur.rio/evento/feira-das-yabas/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Feira das Yabás",
+   "data": "2027-02-14",
+   "horario": "a partir das 13h",
+   "onde": "Praça Paulo da Portela, Oswaldo Cruz",
+   "custo": "grátis",
+   "nota": "2º domingo do mês",
+   "fonte": "https://riotur.rio/evento/feira-das-yabas/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Ensaio técnico do Grupo Especial",
+   "data": "2027-01-23",
+   "horario": "20h (mirins 17h30)",
+   "onde": "Sambódromo",
+   "custo": "grátis",
+   "nota": "Beija-Flor, Paraíso do Tuiuti, União de Maricá",
+   "fonte": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Ensaio técnico do Grupo Especial",
+   "data": "2027-01-24",
+   "horario": "19h (mirins 17h)",
+   "onde": "Sambódromo",
+   "custo": "grátis",
+   "nota": "Vila Isabel, Mocidade, Unidos da Tijuca",
+   "fonte": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Ensaio técnico do Grupo Especial",
+   "data": "2027-01-30",
+   "horario": "20h (mirins 17h30)",
+   "onde": "Sambódromo",
+   "custo": "grátis",
+   "nota": "Salgueiro, Imperatriz, Portela",
+   "fonte": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Lavagem da Sapucaí e ensaio técnico",
+   "data": "2027-01-31",
+   "horario": "Lavagem 17h; ensaios 19h",
+   "onde": "Sambódromo",
+   "custo": "grátis",
+   "nota": "Viradouro, Grande Rio, Mangueira",
+   "fonte": "https://riotur.rio/editorial/calendario-dos-ensaios-tecnicos-e-desfiles-das-escolas-mirins-do-carnaval-2027-e-divulgado/",
+   "conferido": "2026-12-28"
+  },
+  {
+   "nome": "Sesc Verão 2027",
+   "data": "2027-01-15",
+   "horario": "15 a 31/1; programação por unidade ainda não publicada",
+   "onde": "Unidades do Sesc RJ (ex.: Copacabana, Tijuca) e praias",
+   "custo": "grátis",
+   "nota": "Conferir horários no site quando sair",
+   "fonte": "https://www.sescrio.org.br/sesc-verao/",
+   "conferido": "2026-12-28"
+  }
+ ]
+}
